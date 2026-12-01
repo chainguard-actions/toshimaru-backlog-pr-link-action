@@ -4,8 +4,13 @@
   "version": "v2.3.0",
   "commit_sha": "8d2b59a900a5b5be2447e71d7b492dc9b3813360",
   "url": "https://github.com/toshimaru/backlog-pr-link-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/toshimaru/backlog-pr-link-action/v2.3.0/sha256-8c3536ee03d68b2c55712cf2cb021c7663781cb3675ee20ae1d850f2f76d6490.tar.gz",
+    "sha256": "8c3536ee03d68b2c55712cf2cb021c7663781cb3675ee20ae1d850f2f76d6490",
+    "size_bytes": 662383
+  }
 }
